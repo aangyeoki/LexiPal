@@ -1,6 +1,9 @@
 flask
-tensorflow
-TTS
+flask-cors
+tensorflow>=2.16
+coqui-tts
+# Coqui TTS needs FFmpeg installed as well from PyTorch 2.9 on, so stay below it
+torch>=2.2,<2.9
+torchaudio>=2.2,<2.9
 numpy
 pandas
-pickle-mixin

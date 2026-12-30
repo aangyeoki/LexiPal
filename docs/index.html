@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LexiPal: Emotional Speech Generator</title>
+    <meta name="description" content="Type a sentence and LexiPal detects its emotion, then reads it aloud in a matching voice.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="isi">
+        <h1 class="title">LexiPal</h1>
+        <p class="subtitle">Type a sentence. LexiPal detects its emotion and reads it aloud in a matching voice.</p>
+        <div class="input">
+            <textarea id="inputText" placeholder="Enter your text here..." aria-label="Text to speak"></textarea>
+            <button id="button" disabled>Loading model...</button>
+            <p id="result">Predicted Emotion: <span id="emotionDetect"></span></p>
+        </div>
+        <div id="scores" class="scores" hidden></div>
+        <div class="audio">
+            <button id="replay" class="secondary" hidden>Play again</button>
+            <button id="stop" class="secondary" hidden>Stop</button>
+        </div>
+        <p id="status" class="status" role="status"></p>
+    </main>
+
+    <script src="model.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
